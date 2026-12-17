@@ -1,0 +1,103 @@
+{
+  "indexed_at": "2026-12-17T04:11:36.739000+00:00",
+  "total_documents": 13,
+  "total_chunks": 75,
+  "domains": [
+    "finance",
+    "legal",
+    "medical",
+    "technology"
+  ],
+  "domain_doc_counts": {
+    "finance": 3,
+    "legal": 3,
+    "medical": 4,
+    "technology": 3
+  },
+  "domain_chunk_counts": {
+    "finance": 14,
+    "legal": 17,
+    "medical": 26,
+    "technology": 18
+  },
+  "files": [
+    {
+      "domain": "finance",
+      "source_file": "enterprise_ai_budgets.json",
+      "relative_path": "finance/enterprise_ai_budgets.json",
+      "chunks": 2
+    },
+    {
+      "domain": "finance",
+      "source_file": "finqa_corporate_reports.json",
+      "relative_path": "finance/finqa_corporate_reports.json",
+      "chunks": 6
+    },
+    {
+      "domain": "finance",
+      "source_file": "hospital_ai_roi_and_risk.txt",
+      "relative_path": "finance/hospital_ai_roi_and_risk.txt",
+      "chunks": 6
+    },
+    {
+      "domain": "legal",
+      "source_file": "ai_liability_and_gdpr.txt",
+      "relative_path": "legal/ai_liability_and_gdpr.txt",
+      "chunks": 7
+    },
+    {
+      "domain": "legal",
+      "source_file": "healthcare_data_compliance.md",
+      "relative_path": "legal/healthcare_data_compliance.md",
+      "chunks": 4
+    },
+    {
+      "domain": "legal",
+      "source_file": "regulatory_case_law_compendium.txt",
+      "relative_path": "legal/regulatory_case_law_compendium.txt",
+      "chunks": 6
+    },
+    {
+      "domain": "medical",
+      "source_file": "clinical_ai_diagnostics.txt",
+      "relative_path": "medical/clinical_ai_diagnostics.txt",
+      "chunks": 6
+    },
+    {
+      "domain": "medical",
+      "source_file": "general_medicine_handbook.md",
+      "relative_path": "medical/general_medicine_handbook.md",
+      "chunks": 11
+    },
+    {
+      "domain": "medical",
+      "source_file": "pharmacovigilance_guidelines.json",
+      "relative_path": "medical/pharmacovigilance_guidelines.json",
+      "chunks": 3
+    },
+    {
+      "domain": "medical",
+      "source_file": "pubmedqa_clinical_abstracts.json",
+      "relative_path": "medical/pubmedqa_clinical_abstracts.json",
+      "chunks": 6
+    },
+    {
+      "domain": "technology",
+      "source_file": "hotpotqa_multihop_knowledge.json",
+      "relative_path": "technology/hotpotqa_multihop_knowledge.json",
+      "chunks": 6
+    },
+    {
+      "domain": "technology",
+      "source_file": "llm_security_attribution.md",
+      "relative_path": "technology/llm_security_attribution.md",
+      "chunks": 4
+    },
+    {
+      "domain": "technology",
+      "source_file": "rag_and_federated_ai.txt",
+      "relative_path": "technology/rag_and_federated_ai.txt",
+      "chunks": 8
+    }
+  ]
+}

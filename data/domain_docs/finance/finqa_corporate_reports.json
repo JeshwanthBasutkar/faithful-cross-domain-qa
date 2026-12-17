@@ -1,0 +1,23 @@
+{
+  "document_title": "FinQA Corporate Filings, Capital Ratios, and Audit Metrics Subset",
+  "domain": "finance",
+  "source_benchmark": "FinQA-style Corporate Reports",
+  "sections": [
+    {
+      "heading": "FY2025 MedTech Corp 10-K Consolidated Financial Performance",
+      "content": "MedTech Corp reported FY2025 consolidated revenue of $4,860 million, up 14.3% from $4,252 million in FY2024, driven by AI imaging software subscriptions ($1,120 million, +31.8% YoY). Gross margin expanded from 61.4% to 64.2%, while operating income rose to $923 million (19.0% operating margin). Free cash flow reached $745 million after $210 million in R&D capitalization and $165 million in capital expenditures, yielding a net debt-to-EBITDA ratio of 1.35x."
+    },
+    {
+      "heading": "Basel III Capital Adequacy and Operational Risk for AI Banking",
+      "content": "Under Basel III finalization (Basel 3.1) rules, systemically important banks must maintain a minimum Common Equity Tier 1 (CET1) capital ratio of 4.5% plus a 2.5% capital conservation buffer and institution-specific G-SIB surcharges (typically 1.0% to 2.5%). Under the Standardized Approach for Operational Risk, banks whose annual losses from model errors, cyber incidents, or unverified automated underwriting exceed internal loss multipliers face higher risk-weighted asset (RWA) capital charges."
+    },
+    {
+      "heading": "SEC Climate & Cybersecurity Disclosure Costs (Form 8-K / 10-K)",
+      "content": "Under the SEC Cybersecurity Risk Management rules (17 CFR Part 229.106), public registrants must disclose material cybersecurity incidents on Form 8-K Item 1.05 within 4 business days of determining materiality. Financial audits across 65 S&P 500 enterprises indicate median annual compliance and third-party AI vendor assurance expenditures of $2.4 million per firm."
+    },
+    {
+      "heading": "SaaS Unit Economics: Net Dollar Retention and CAC Payback",
+      "content": "Enterprise healthcare AI SaaS vendors in the 2025 benchmark achieved a median Net Dollar Retention (NDR) of 118%, gross churn below 4.5% annually, and a Customer Acquisition Cost (CAC) payback period of 14.2 months when selling audited clinical workflows with explainable citation trails."
+    }
+  ]
+}

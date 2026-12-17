@@ -1,0 +1,13 @@
+Title: Regulatory Case Law, FDA Software as a Medical Device (SaMD), and US State Privacy Statutes
+
+1. FDA 21 CFR Part 820 and AI/ML Predetermined Change Control Plans (PCCP)
+Under the U.S. Food and Drug Administration (FDA) Quality System Regulation (21 CFR Part 820, harmonized with ISO 13485 under the Quality Management System Regulation) and Section 3308 of FDORA, AI-enabled Software as a Medical Device (SaMD) manufacturers seeking continuous model updates must obtain an authorized Predetermined Change Control Plan (PCCP). A PCCP specifies the exact modification protocol, verification metrics, re-training data governance, and clinical safety guardrails so model updates do not silently degrade sensitivity in protected subgroups.
+
+2. CCPA/CPRA Automated Decision-Making Technology (ADMT) Rights
+Under the California Consumer Privacy Act as amended by the California Privacy Rights Act (CPRA, Cal. Civ. Code § 1798.100 et seq.), consumers hold the right to opt out of Automated Decision-Making Technology (ADMT) used for significant decisions in employment, healthcare access, housing, or financial lending, as well as the right to access meaningful logic and data provenance behind automated outputs.
+
+3. SEC Rule 10b-5 Liability for AI Washing and Misstated Financial Claims
+Under Section 10(b) of the Securities Exchange Act of 1934 and SEC Rule 10b-5, corporations and executives face civil enforcement and shareholder class-action liability if they make materially false or unsubstantiated claims regarding AI accuracy, clinical validation, or revenue attribution ("AI washing") in public filings or investor communications. Maintaining verifiable evaluation logs and deterministic citation grounding mitigates scienter and misstatement risk.
+
+4. EU AI Act Penalties and Transparency Obligations for GPAI Models
+Article 99 of the EU AI Act establishes tiered administrative fines up to EUR 35 million or 7% of global annual turnover for prohibited AI practices, and up to EUR 15 million or 3% of global annual turnover for non-compliance with high-risk AI obligations or General-Purpose AI (GPAI) transparency duties under Article 53 (including publishing training data summaries and copyright compliance policies).

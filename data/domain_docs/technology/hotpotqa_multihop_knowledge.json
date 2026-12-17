@@ -1,0 +1,23 @@
+{
+  "document_title": "HotpotQA-Style Multi-Hop Technology & Reasoning Corpus",
+  "domain": "technology",
+  "source_benchmark": "HotpotQA-style Multi-Hop Knowledge",
+  "sections": [
+    {
+      "heading": "Transformer Self-Attention and Long-Context Bottlenecks",
+      "content": "The Transformer architecture (Vaswani et al., 2017) replaced recurrent neural networks with scaled dot-product multi-head self-attention: Attention(Q, K, V) = softmax((Q K^T) / sqrt(d_k)) V. While self-attention enables parallel token processing, standard attention scales quadratically O(n^2) in memory and compute with sequence length n, motivating retrieval-augmented generation (RAG) and sparse/FlashAttention kernels to ground long-document reasoning without stuffing entire corpora into the prompt."
+    },
+    {
+      "heading": "Faithfulness Evaluation Frameworks: RAGAS, FactScore, and NLI",
+      "content": "Modern RAG evaluation suites such as FactScore and RAGAS decompose generated answers into atomic factual propositions and verify each proposition against retrieved source passages using Natural Language Inference (NLI) or lexical-semantic alignment. Separating retrieval quality (Context Recall and MRR) from generation grounding (Faithfulness and Citation Precision) pinpoints whether an error stems from a missed document or an LLM hallucination."
+    },
+    {
+      "heading": "Zero-Knowledge Proofs and Verifiable AI Inference",
+      "content": "Zero-knowledge succinct non-interactive arguments of knowledge (zk-SNARKs) allow a cloud AI provider to prove mathematically that a specific model checkpoint produced an output on committed inputs without revealing proprietary model weights or raw patient records. Combining zk-SNARK audit commitments with deterministic RAG citation hashes establishes tamper-evident provenance for regulated legal and medical audits."
+    },
+    {
+      "heading": "Dense Passage Retrieval vs Sparse Lexical BM25 in Out-of-Domain Shift",
+      "content": "BEIR zero-shot retrieval benchmarks show that pure dense bi-encoder embeddings degrade on out-of-domain corpora containing rare proper nouns, drug names (such as apixaban or rivaroxaban), or legal citations (such as 21 CFR Part 820), whereas combining BM25 lexical matching with semantic vectors via Reciprocal Rank Fusion consistently outperforms either standalone retriever."
+    }
+  ]
+}

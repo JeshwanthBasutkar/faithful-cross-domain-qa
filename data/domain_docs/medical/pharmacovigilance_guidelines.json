@@ -1,0 +1,15 @@
+{
+  "document_title": "Pharmacovigilance and Drug Interaction Evidence Synthesis",
+  "domain": "medical",
+  "published_year": 2025,
+  "sections": [
+    {
+      "heading": "Anticoagulant Bleeding Risk with NSAIDs",
+      "content": "Co-administration of direct oral anticoagulants (DOACs) such as apixaban or rivaroxaban with nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen increases the risk of major gastrointestinal bleeding by 2.3-fold compared with DOAC monotherapy. Clinical guidelines recommend acetaminophen as a safer first-line analgesic alternative for patients on chronic anticoagulation, alongside proton pump inhibitor (PPI) gastroprotection when anti-inflammatory therapy cannot be avoided."
+    },
+    {
+      "heading": "AI-Assisted Adverse Event Detection",
+      "content": "Natural language processing pipelines scanning unstructured discharge summaries detected 31% more adverse drug events (ADEs) than voluntary clinician reporting alone. To prevent fabricated dosage recommendations in clinical chatbots, medical safety boards mandate strict citation grounding where every stated dosage range and contraindication must trace directly to an approved formulary monograph."
+    }
+  ]
+}

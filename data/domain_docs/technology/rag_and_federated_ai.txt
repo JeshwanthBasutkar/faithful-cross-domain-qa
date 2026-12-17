@@ -1,0 +1,10 @@
+Title: Cross-Domain Retrieval-Augmented Generation and Federated Privacy Architecture
+
+1. Hybrid Retrieval and Reciprocal Rank Fusion (RRF)
+Enterprise question answering across heterogeneous domains—such as medical guidelines, legal statutes, and financial disclosures—frequently fails with single-index dense retrieval due to domain-specific vocabulary mismatch (e.g., ICD-10 codes, statutory citations, and financial ratios). Hybrid retrieval combines lexical sparse scoring (BM25) with semantic vector similarity using Reciprocal Rank Fusion (RRF): score(d) = sum_r 1 / (k + rank_r(d)), with smoothing constant k = 60. Diversity-aware cross-domain re-ranking prevents a single high-frequency domain from crowding out essential evidence from secondary domains.
+
+2. Faithfulness Verification and NLI Grounding
+Faithfulness in Retrieval-Augmented Generation (RAG) measures whether every factual claim in a generated answer is strictly entailed by the retrieved evidence passages, without unsupported extrapolations or intrinsic hallucinations. Verification pipelines decompose each response into atomic claims, align each claim with candidate evidence spans, and evaluate lexical overlap, semantic similarity, entity/numeric consistency, and negation polarity. If supporting evidence falls below a calibrated confidence threshold, a faithful system abstains rather than fabricating an answer.
+
+3. Federated Learning for Multi-Institutional AI
+Federated learning enables multiple hospitals or banks to collaboratively train diagnostic or risk models without centralizing raw patient or customer records. Instead of moving raw records across jurisdictions, each institution computes local model weight updates on-premise and transmits only encrypted or differentially private gradients (typically using Secure Aggregation and Gaussian noise with privacy budget epsilon <= 2.0) to an orchestration server.

@@ -1,0 +1,15 @@
+{
+  "document_title": "Enterprise AI Governance Cost Benchmarks 2025",
+  "domain": "finance",
+  "published_year": 2025,
+  "sections": [
+    {
+      "heading": "Compliance Budgeting for High-Risk AI",
+      "content": "Financial and healthcare enterprises subject to EU AI Act high-risk obligations budget an average of 12% to 16% of their total AI project spend for compliance, documentation, red-teaming, and automated faithfulness verification. Implementing deterministic citation verification reduces manual compliance audit hours by 44% across regulated quarterly reviews."
+    },
+    {
+      "heading": "Cost Comparison: Federated Learning vs Centralized Cloud",
+      "content": "While federated learning infrastructure adds approximately $185,000 in initial orchestration and secure aggregation engineering overhead compared to centralized cloud training, it eliminates cross-border raw patient data transfer fees and lowers cyber-insurance premiums by up to 14% due to reduced breach blast radius."
+    }
+  ]
+}

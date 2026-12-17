@@ -1,0 +1,48 @@
+project:
+  name: "Faithful Cross-Domain QA"
+  version: "1.0.0"
+
+paths:
+  domain_docs_dir: "data/domain_docs"
+  index_dir: "data/index"
+  eval_dataset_path: "data/eval_dataset.json"
+  eval_results_path: "data/eval_results.json"
+
+ingestion:
+  chunk_size: 420           # target characters per chunk
+  chunk_overlap: 100        # character overlap between adjacent chunks
+  min_chunk_chars: 60       # discard tiny trailing fragments
+  supported_extensions: [".txt", ".md", ".json", ".jsonl", ".pdf"]
+
+retrieval:
+  backend: "hybrid"         # "hybrid" (BM25 + TF-IDF), "bm25", "tfidf", or "dense" (sentence-transformers)
+  dense_model: "all-MiniLM-L6-v2"
+  top_k: 6
+  bm25_weight: 0.45
+  tfidf_weight: 0.55
+  rrf_k: 60
+  cross_domain_diversity: true   # ensures multi-domain questions pull balanced evidence across domains
+  min_relevance_score: 0.08
+
+generator:
+  backend: "extractive_grounded" # "extractive_grounded" (offline deterministic), "gemini", or "groq"
+  gemini_model: "gemini-3.8-flash"
+  groq_model: "llama-3.3-70b-versatile"
+  max_answer_sentences: 3
+  abstention_threshold: 0.14
+  min_coverage_threshold: 0.22
+  temperature: 0.1
+
+explainer:
+  min_claim_attribution: 0.18
+  max_citations_per_claim: 2
+
+faithfulness:
+  support_threshold: 0.38        # minimum claim-to-evidence support score to consider claim supported
+  partial_threshold: 0.22        # below support_threshold but >= partial_threshold is partially supported
+  strict_numeric_check: true     # verifies numbers/percentages/years in claims exist in retrieved evidence
+  strict_negation_check: true    # flags polarity mismatches between claims and evidence
+
+server:
+  host: "127.0.0.1"
+  port: 8000

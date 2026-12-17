@@ -1,0 +1,219 @@
+[
+  {
+    "id": "q01",
+    "question": "What sensitivity and specificity did the deep-learning chest radiograph triage model achieve for acute pneumothorax, and how did it perform in pediatric patients?",
+    "domains": ["medical"],
+    "answerable": true,
+    "gold_answer": "Across 48,200 adult scans, the AI triage model achieved 94.2% sensitivity and 88.7% specificity for acute pneumothorax, cutting median radiologist turnaround time from 47 minutes to 11 minutes. However, sensitivity dropped to 79.4% in pediatric patients under 12 years old due to anatomical variance and cohort underrepresentation.",
+    "gold_evidence": [
+      {
+        "domain": "medical",
+        "source_file": "clinical_ai_diagnostics.txt",
+        "key_phrase": "94.2% and a specificity of 88.7%"
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "Why are medical triage AI tools classified under the EU AI Act, and what human oversight rules do hospitals impose on positive AI flags?",
+    "domains": ["legal", "medical"],
+    "answerable": true,
+    "gold_answer": "Under the EU AI Act (Regulation 2024/1689), AI systems used as medical device safety components or for emergency patient triage priority are classified as High-Risk AI systems requiring continuous risk management, event logging, and human oversight. Clinically, medical boards restrict autonomous tools to clinical decision support and require every high-risk positive flag to be co-signed by a board-certified radiologist within 30 minutes.",
+    "gold_evidence": [
+      {
+        "domain": "legal",
+        "source_file": "ai_liability_and_gdpr.txt",
+        "key_phrase": "High-Risk AI systems"
+      },
+      {
+        "domain": "medical",
+        "source_file": "clinical_ai_diagnostics.txt",
+        "key_phrase": "co-signed by a board-certified radiologist within 30 minutes"
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "How do HIPAA and GDPR differ regarding pseudonymized data transfers and data breach notification deadlines?",
+    "domains": ["legal"],
+    "answerable": true,
+    "gold_answer": "HIPAA permits sharing data de-identified under Safe Harbor (removing 18 identifiers) or Expert Determination without patient authorization, whereas GDPR treats pseudonymized data with an existing re-identification key as regulated personal data requiring Standard Contractual Clauses or an adequacy decision. For breaches, HIPAA requires notification within 60 calendar days (for 500+ individuals), while GDPR Article 33 imposes a stricter 72-hour deadline to notify the supervisory authority.",
+    "gold_evidence": [
+      {
+        "domain": "legal",
+        "source_file": "healthcare_data_compliance.md",
+        "key_phrase": "72-hour deadline"
+      },
+      {
+        "domain": "legal",
+        "source_file": "healthcare_data_compliance.md",
+        "key_phrase": "Standard Contractual Clauses"
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "What are the financial ROI, payback period, and malpractice insurance benefits of deploying audited human-in-the-loop radiology AI?",
+    "domains": ["finance", "medical"],
+    "answerable": true,
+    "gold_answer": "A 2025 audit of 22 health systems showed AI radiology triage reduced ED length-of-stay by 18 minutes per chest scan, saved $1.42 million annually per 400-bed hospital against $680,000 upfront costs, and achieved a median payback period of 11.5 months. Malpractice insurers also offer a 6% to 9% premium discount for audited human-in-the-loop AI workflows with immutable citation logs.",
+    "gold_evidence": [
+      {
+        "domain": "finance",
+        "source_file": "hospital_ai_roi_and_risk.txt",
+        "key_phrase": "11.5 months"
+      },
+      {
+        "domain": "finance",
+        "source_file": "hospital_ai_roi_and_risk.txt",
+        "key_phrase": "6% to 9% premium discount"
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "How does federated learning address cross-border healthcare compliance and what are its financial trade-offs compared to centralized cloud training?",
+    "domains": ["technology", "legal", "finance"],
+    "answerable": true,
+    "gold_answer": "Federated learning trains models without moving raw patient records across jurisdictions by keeping data on-premise and transmitting only encrypted or differentially private gradients (using Secure Aggregation and epsilon <= 2.0), avoiding cross-border personal data transfers regulated under GDPR. Financially, it adds roughly $185,000 in initial engineering overhead compared to centralized cloud training, but eliminates cross-border data transfer fees and lowers cyber-insurance premiums by up to 14%.",
+    "gold_evidence": [
+      {
+        "domain": "technology",
+        "source_file": "rag_and_federated_ai.txt",
+        "key_phrase": "encrypted or differentially private gradients"
+      },
+      {
+        "domain": "finance",
+        "source_file": "enterprise_ai_budgets.json",
+        "key_phrase": "$185,000 in initial orchestration"
+      },
+      {
+        "domain": "legal",
+        "source_file": "healthcare_data_compliance.md",
+        "key_phrase": "cross-border"
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "How do explainable RAG pipelines and attribution scoring help satisfy GDPR Article 22 and ECOA requirements?",
+    "domains": ["technology", "legal", "finance"],
+    "answerable": true,
+    "gold_answer": "GDPR Article 22 gives individuals the right to meaningful information about automated decision logic, while ECOA requires lenders using ML or LLMs to give specific, evidence-backed adverse action reasons. Explainable RAG satisfies these transparency mandates by computing sentence-level attribution scores and linking every generated claim to verifiable source documents.",
+    "gold_evidence": [
+      {
+        "domain": "legal",
+        "source_file": "ai_liability_and_gdpr.txt",
+        "key_phrase": "Article 22"
+      },
+      {
+        "domain": "finance",
+        "source_file": "hospital_ai_roi_and_risk.txt",
+        "key_phrase": "Equal Credit Opportunity Act (ECOA)"
+      },
+      {
+        "domain": "technology",
+        "source_file": "llm_security_attribution.md",
+        "key_phrase": "attribution scores"
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "What bleeding risk occurs when combining DOACs with NSAIDs, and what safeguards are required in clinical chatbots?",
+    "domains": ["medical"],
+    "answerable": true,
+    "gold_answer": "Co-administering DOACs such as apixaban or rivaroxaban with NSAIDs like ibuprofen increases major gastrointestinal bleeding risk by 2.3-fold; guidelines recommend acetaminophen first-line or PPI gastroprotection. To prevent fabricated dosage advice, medical safety boards require strict citation grounding tracing every dosage and contraindication to an approved formulary monograph.",
+    "gold_evidence": [
+      {
+        "domain": "medical",
+        "source_file": "pharmacovigilance_guidelines.json",
+        "key_phrase": "2.3-fold"
+      },
+      {
+        "domain": "medical",
+        "source_file": "pharmacovigilance_guidelines.json",
+        "key_phrase": "approved formulary monograph"
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "Why is hybrid retrieval with Reciprocal Rank Fusion preferred over single-index dense retrieval in enterprise cross-domain QA?",
+    "domains": ["technology"],
+    "answerable": true,
+    "gold_answer": "Single-index dense retrieval often struggles across medical, legal, and financial texts due to specialized vocabulary mismatches like ICD-10 codes and statutory citations. Hybrid retrieval combines lexical BM25 scoring with semantic vector similarity via Reciprocal Rank Fusion (score(d) = sum_r 1/(k + rank_r(d)), k=60) and uses diversity-aware re-ranking so one domain does not crowd out others.",
+    "gold_evidence": [
+      {
+        "domain": "technology",
+        "source_file": "rag_and_federated_ai.txt",
+        "key_phrase": "Reciprocal Rank Fusion (RRF)"
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "What are the maximum administrative fines under GDPR and HIPAA, and how much do regulated enterprises budget for EU AI Act compliance?",
+    "domains": ["finance", "legal"],
+    "answerable": true,
+    "gold_answer": "GDPR Tier-2 administrative fines can reach EUR 20 million or 4% of worldwide annual turnover, while HIPAA civil penalties reach $2.13 million per violation category annually for uncorrected willful neglect. Regulated financial and healthcare enterprises budget 12% to 16% of total AI project spend for compliance, documentation, red-teaming, and faithfulness verification.",
+    "gold_evidence": [
+      {
+        "domain": "finance",
+        "source_file": "hospital_ai_roi_and_risk.txt",
+        "key_phrase": "EUR 20 million or 4%"
+      },
+      {
+        "domain": "finance",
+        "source_file": "enterprise_ai_budgets.json",
+        "key_phrase": "12% to 16%"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "What is the exact 2026 quantum-encryption licensing fee set by the International Maritime Organization for autonomous cargo ships?",
+    "domains": ["legal", "finance", "technology"],
+    "answerable": false,
+    "gold_answer": "Insufficient evidence in the retrieved cross-domain documents to answer this question reliably.",
+    "gold_evidence": []
+  },
+  {
+    "id": "q11",
+    "question": "What is fever, how is it clinically defined, and how is mild adult outpatient fever managed differently from neonatal fever?",
+    "domains": ["medical"],
+    "answerable": true,
+    "gold_answer": "Fever (pyrexia) is a regulated elevation of core body temperature >= 38.0 C (100.4 F) caused by an upward shift in the hypothalamic set-point driven by cytokines and PGE2. Mild adult outpatient fever without red-flag symptoms is managed supportively with oral hydration and acetaminophen or ibuprofen, whereas neonates under 28 days old with rectal temperature >= 38.0 C require immediate emergency evaluation, cultures, and empiric IV antibiotics.",
+    "gold_evidence": [
+      {
+        "domain": "medical",
+        "source_file": "general_medicine_handbook.md",
+        "key_phrase": "38.0 degrees Celsius"
+      },
+      {
+        "domain": "medical",
+        "source_file": "general_medicine_handbook.md",
+        "key_phrase": "neonates under 28 days old"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "What FY2025 consolidated revenue and operating margin did MedTech Corp report, and what legal liability applies under SEC Rule 10b-5 for unsubstantiated AI revenue claims?",
+    "domains": ["finance", "legal"],
+    "answerable": true,
+    "gold_answer": "MedTech Corp reported FY2025 consolidated revenue of $4,860 million (up 14.3% YoY) and operating income of $923 million (19.0% operating margin). Under Section 10(b) and SEC Rule 10b-5, corporations and executives face civil enforcement and shareholder class-action liability for materially false or unsubstantiated AI claims (AI washing) in public filings or investor communications.",
+    "gold_evidence": [
+      {
+        "domain": "finance",
+        "source_file": "finqa_corporate_reports.json",
+        "key_phrase": "$4,860 million"
+      },
+      {
+        "domain": "legal",
+        "source_file": "regulatory_case_law_compendium.txt",
+        "key_phrase": "SEC Rule 10b-5"
+      }
+    ]
+  }
+]

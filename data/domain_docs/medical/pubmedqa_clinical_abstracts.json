@@ -1,0 +1,23 @@
+{
+  "document_title": "PubMedQA Clinical Evidence Abstracts Subset",
+  "domain": "medical",
+  "source_benchmark": "PubMedQA-style Synthesis",
+  "sections": [
+    {
+      "heading": "PMID-341028: Procalcitonin-Guided Antibiotic Stewardship in Respiratory Infections",
+      "content": "A multicenter randomized controlled trial (n = 1,656 adults with acute lower respiratory tract infections) tested whether procalcitonin (PCT)-guided protocols safely reduce unnecessary antibiotic exposure. Patients whose clinicians followed PCT thresholds (< 0.25 ng/mL discouraging antibiotics) received a mean of 4.2 antibiotic days versus 7.8 days in standard care (46% reduction, p < 0.001) with no statistically significant difference in 30-day mortality (3.1% vs 3.3%) or ICU readmission."
+    },
+    {
+      "heading": "PMID-358914: Low-Dose Aspirin in Primary Cardiovascular Prevention",
+      "content": "Pooled clinical trial evidence across 164,225 adults without known atherosclerotic cardiovascular disease demonstrated that daily low-dose aspirin (75 to 100 mg) reduced nonfatal myocardial infarction by 11% but increased major extracranial bleeding events by 43% (absolute risk increase 0.47% over 5 years). Consequently, USPSTF guidelines advise against initiating low-dose aspirin for primary prevention in adults aged 60 years or older."
+    },
+    {
+      "heading": "PMID-372410: High-Sensitivity Troponin Rule-Out Protocols in Emergency Chest Pain",
+      "content": "Rapid 0/1-hour high-sensitivity cardiac troponin T (hs-cTnT) algorithms validated across 11,400 emergency department patients presenting with acute chest pain achieved a negative predictive value (NPV) of 99.6% for acute myocardial infarction, enabling safe same-day discharge for 58% of low-risk patients without increased 30-day major adverse cardiac events."
+    },
+    {
+      "heading": "PMID-389105: Empiric Antipyretic vs Physical Cooling in Febrile Critically Ill Adults",
+      "content": "In mechanically ventilated ICU patients with non-neurological infectious fever (38.5 C to 39.8 C), aggressive pharmacologic antipyresis did not lower 28-day mortality compared with permissive fever management (19.4% vs 18.8%, p = 0.72), whereas uncontrolled hyperthermia > 40.5 C warranted active surface cooling to prevent myocardial oxygen demand mismatch and rhabdomyolysis."
+    }
+  ]
+}
