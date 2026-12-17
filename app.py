@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import time
 from pathlib import Path
@@ -914,9 +915,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Faithful Cross-Domain QA CLI & Web Server")
     sub = parser.add_subparsers(dest="command")
 
+    env_port = os.getenv("PORT")
+    default_host = "0.0.0.0" if env_port else CONFIG.get("server", {}).get("host", "127.0.0.1")
+    default_port = int(env_port) if env_port else int(CONFIG.get("server", {}).get("port", 8000))
+
     serve_p = sub.add_parser("serve", help="Start FastAPI web application")
-    serve_p.add_argument("--host", default=CONFIG.get("server", {}).get("host", "127.0.0.1"))
-    serve_p.add_argument("--port", type=int, default=int(CONFIG.get("server", {}).get("port", 8000)))
+    serve_p.add_argument("--host", default=default_host)
+    serve_p.add_argument("--port", type=int, default=default_port)
 
     sub.add_parser("ingest", help="Load, chunk, and index domain documents")
 
@@ -958,8 +963,8 @@ def main() -> None:
         )
         print(json.dumps(report["aggregate_metrics"], indent=2))
     else:
-        host = getattr(args, "host", CONFIG.get("server", {}).get("host", "127.0.0.1"))
-        port = getattr(args, "port", int(CONFIG.get("server", {}).get("port", 8000)))
+        host = getattr(args, "host", default_host)
+        port = getattr(args, "port", default_port)
         uvicorn.run("app:app", host=host, port=port, reload=False)
 
 
